@@ -20,7 +20,8 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install "git+https://github.com/mikejgray/neon-data-models@FEAT_Notifications"
+          # The notification models are not upstream yet: FEAT_Notifications on the org fork, pinned to its commit.
+          pip install "git+https://github.com/OscillateLabsLLC/neon-data-models@baff01ba6693d1d22abca19d833c31c519a44837"
           pip install ".[test,dev]"
       - name: Test with pytest
         run: |
